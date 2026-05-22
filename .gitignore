@@ -21,3 +21,15 @@ Thumbs.db
 
 # Generated outputs
 resultado_*.xlsx
+
+# Local data files
+Documentos/*.xlsx
+
+# Accidental/suspicious files in project root
+/0
+/1
+/8
+/bool
+/str
+/pd.DataFrame
+/tuple[[]Dict
